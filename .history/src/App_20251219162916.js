@@ -1,0 +1,27 @@
+import "./App.css";
+import { createTheme, ThemeProvider } from "@mui/material/styles";
+//import MUI components here
+import Container from "@mui/material/Container";
+
+const theme = createTheme({
+  typography: {
+    fontFamily: ["Roboto", "Arial", "sans-serif"],
+  },
+});
+
+function App() {
+  return (
+    <div className="App">
+      <ThemeProvider theme={theme}>
+        <Container maxWidth="sm" style={{ background: "green" }}>
+          {/*Card */}
+          <div>
+            <div></div>
+          </div>
+        </Container>
+      </ThemeProvider>
+    </div>
+  );
+}
+
+export default App;

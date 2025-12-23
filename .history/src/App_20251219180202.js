@@ -1,0 +1,89 @@
+import "./App.css";
+import { createTheme, ThemeProvider } from "@mui/material/styles";
+//import MUI components here
+import Container from "@mui/material/Container";
+import Typography from "@mui/material/Typography";
+import CloudIcon from "@mui/icons-material/Cloud";
+const theme = createTheme({
+  typography: {
+    fontFamily: ["Roboto", "Arial", "sans-serif"],
+  },
+});
+
+function App() {
+  return (
+    <div className="App">
+      <ThemeProvider theme={theme}>
+        <Container maxWidth="sm">
+          {/*content container */}
+          <div
+            style={{
+              height: "100vh",
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+            }}
+          >
+            {/*Card */}
+            <div
+              style={{
+                background: "#2196f3",
+                color: "white",
+                padding: "10px",
+                borderRadius: "15px",
+                boxShadow: "0px 11px 1px rgba(0,0,0,0.05)",
+              }}
+            >
+              {/*content */}
+              <div>
+                {/*city and time */}
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "start",
+                    alignItems: "end",
+                  }}
+                  dir="ltr"
+                >
+                  <Typography variant="h2" style={{ marginRight: "20px" }}>
+                    Alger
+                  </Typography>
+                  <Typography variant="h5" style={{ marginRight: "20px" }}>
+                    Vendredi-2025 5:00 PM
+                  </Typography>
+                </div>
+                {/*--city and time-- */}
+                <hr />
+                {/*degre and description */}
+                <div>
+                  {/*temp */}
+                  <div>
+                    <Typography variant="h5" style={{ textAlign: "right" }}>
+                      38°C
+                    </Typography>
+                    {/*todo:temp image */}
+                  </div>
+                  {/*--temp-- */}
+                  <Typography variant="h6">broken clouds</Typography>
+                  {/*min and max */}
+                  <div>
+                    <h5>Min:34</h5>
+                    <h5>Min:34</h5>
+                    <h5>Max:39</h5>
+                  </div>
+                </div>
+                {/*--degre and description-- */}
+                <cloudIcon style={{ color: "white", fontSize: 200 }} />
+              </div>
+              {/*--content-- */}
+            </div>
+            {/*--Card-- */}
+          </div>
+          {/*--content container -*/}
+        </Container>
+      </ThemeProvider>
+    </div>
+  );
+}
+
+export default App;

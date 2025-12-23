@@ -1,0 +1,65 @@
+import "./App.css";
+import { createTheme, ThemeProvider } from "@mui/material/styles";
+//import MUI components here
+import Container from "@mui/material/Container";
+import Typography from "@mui/material/Typography";
+
+const theme = createTheme({
+  typography: {
+    fontFamily: ["Roboto", "Arial", "sans-serif"],
+  },
+});
+
+function App() {
+  return (
+    <div className="App">
+      <ThemeProvider theme={theme}>
+        <Container maxWidth="sm">
+          {/*content container */}
+          <div
+            style={{
+              height: "100vh",
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+            }}
+          >
+            {/*Card */}
+            <div>
+              {/*content */}
+              <div>
+                {/*city and time */}
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "start",
+                    alignItems: "end",
+                  }}
+                  dir="ltr"
+                >
+                  <Typography variant="h2" style={{ marginRight: "20px" }}>
+                    Alger
+                  </Typography>
+                  <Typography variant="h5" style={{ marginRight: "20px" }}>
+                    Vendredi-2025 5:00 PM
+                  </Typography>
+                </div>
+                {/*--city and time-- */}
+                <hr />
+                {/*degre and description */}
+                <div></div>
+                {/*--degre and description-- */}
+                <hr />
+              </div>
+              {/*--content-- */}
+            </div>
+            {/*--Card-- */}
+          </div>
+          {/*--content container -*/}
+        </Container>
+      </ThemeProvider>
+    </div>
+  );
+}
+
+export default App;
